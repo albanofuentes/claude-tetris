@@ -217,3 +217,25 @@ kbd {
 #restart-btn:hover {
   background: var(--restart-hover);
 }
+
+/* ==== Skins ==== */
+#skin-select {
+  background: var(--kbd-bg);
+  border: 1px solid var(--kbd-border);
+  color: var(--fg-text);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.15s;
+}
+
+#skin-select:hover {
+  background: var(--kbd-border);
+}
+
+#skin-select:focus {
+  outline: 1px solid var(--accent);
+}
