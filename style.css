@@ -217,3 +217,166 @@ kbd {
 #restart-btn:hover {
   background: var(--restart-hover);
 }
+
+/* ==== Records ==== */
+.hidden {
+  display: none;
+}
+
+/* ---- Pantalla de inicio ---- */
+.start-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.start-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 32px;
+  background: var(--board-bg);
+  border: 1px solid var(--board-border);
+  border-radius: 8px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+  min-width: 280px;
+}
+
+.start-records {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+}
+
+.start-stats {
+  display: flex;
+  gap: 24px;
+}
+
+.start-stats .panel-section {
+  align-items: center;
+}
+
+.start-stats .value {
+  font-size: 20px;
+}
+
+.start-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+#play-btn {
+  background: var(--restart-bg);
+  color: var(--restart-color);
+  border: none;
+  border-radius: 6px;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.15s;
+}
+
+#play-btn:hover {
+  background: var(--restart-hover);
+}
+
+#reset-records-btn {
+  background: transparent;
+  color: var(--controls-color);
+  border: 1px solid var(--kbd-border);
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+#reset-records-btn:hover {
+  background: var(--kbd-bg);
+  color: var(--fg-text);
+}
+
+/* ---- Tabla de records (compartida entre inicio y game over) ---- */
+.records-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+}
+
+.records-table td {
+  padding: 4px 8px;
+  color: var(--fg-text);
+}
+
+.records-table td:first-child {
+  color: var(--label-color);
+  width: 24px;
+}
+
+.records-table td:last-child {
+  text-align: right;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.records-empty {
+  font-size: 12px;
+  color: var(--controls-color);
+}
+
+.records-highlight {
+  background: rgba(122, 162, 247, 0.18);
+  border-radius: 4px;
+}
+
+/* ---- Records en overlay de game over ---- */
+.overlay-records {
+  width: 100%;
+  max-width: 220px;
+}
+
+.overlay-save-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+#overlay-name-input {
+  background: var(--kbd-bg);
+  border: 1px solid var(--kbd-border);
+  color: var(--fg-text);
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 13px;
+  width: 120px;
+}
+
+#overlay-save-btn {
+  background: var(--restart-bg);
+  color: var(--restart-color);
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#overlay-save-btn:hover {
+  background: var(--restart-hover);
+}
+
+/* ---- Combo en panel lateral ---- */
+#combo-section .value {
+  color: var(--overlay-title);
+}
